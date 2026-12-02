@@ -4,6 +4,11 @@ import streamlit as st
 
 load_dotenv()
 client = genai.Client()
+st.set_page_config(
+    page_title="Travas",
+    page_icon="✈️",
+    layout="centered",
+)
 
 st.set_page_config(page_title="Travel Assistant", page_icon="✈️", layout="centered")
 
