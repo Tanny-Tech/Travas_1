@@ -1,0 +1,25 @@
+# ✈️ Travel Assistant
+
+An interactive AI-powered travel planner built with **Streamlit** and **Google Gemini** (`google-genai`). It features a custom black-and-emerald-green textured interface, structured trip inputs, real-time streamed responses, and multi-turn follow-up chat.
+
+---
+
+## ✨ Features
+
+* **Structured Trip Planner:** Enter your destination, choose your companion type (**Solo**, **Friends**, **Couple**, **Wife**, or **Family**), and specify the group size.
+* **Real-Time Streaming:** Streams travel itineraries and recommendations directly into the UI using `st.empty()` without requiring `pandas` or heavy third-party data libraries.
+* **Multi-Turn Follow-Up Chat:** Continue the conversation seamlessly via the bottom chat bar to refine itineraries, ask about budgets, or explore local tips—backed by `st.session_state` and `previous_interaction_id`.
+* **Black & Emerald Textured UI:** Custom dark obsidian background with subtle emerald radial lighting, dot-matrix texture, and styled cards built purely with native Streamlit components.
+* **One-Click Reset:** Clear chat history anytime with the **Clear Chat** button to start planning a new trip.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Python 3.10+**
+* **[Streamlit](https://streamlit.io/)** — Web UI and session state management
+* **[Google GenAI SDK](https://pypi.org/project/google-genai/)** (`gemini-3.5-flash-lite`) — Streaming AI responses
+* **[python-dotenv](https://pypi.org/project/python-dotenv/)** — Environment variable management
+
+---
+
