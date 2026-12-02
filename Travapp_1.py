@@ -1,5 +1,5 @@
-from dotenv import load_dotenv
 from google import genai
+from dotenv import load_dotenv
 import streamlit as st
 
 load_dotenv()
